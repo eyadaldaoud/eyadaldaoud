@@ -1,21 +1,21 @@
-# Hi, I'm Eyad
+<h1 align="center">Hi, I'm Eyad</h1>
+<p align="center">Software engineer building web products end to end.</p>
 
-Software engineer building web products end to end.
+<h2 align="center">GitHub activity</h2>
+<div align="center">
+<img src="https://github-contribution-merger.apoorvdarshan.com/api/merge?users=eyadaldaoud&theme=github-dark" width="600" alt="GitHub contribution graph">
+<img src="https://streak-stats.demolab.com?user=eyadaldaoud&theme=dark&hide_border=true&disable_animations=true" width="600" alt="GitHub streak stats">
+</div>
 
-## GitHub activity
+<h2 align="center">GitHub stats</h2>
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=eyadaldaoud&show_icons=true&theme=dark&hide_border=true&disable_animations=true&custom_title=Eyad%27s%20GitHub%20Stats" width="600" alt="Eyad's GitHub stats">
+</div>
 
-![GitHub contribution graph](https://github-contribution-merger.apoorvdarshan.com/api/merge?users=eyadaldaoud&theme=default)
+<h2 align="center">Top languages</h2>
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eyadaldaoud&layout=compact&theme=dark&hide_border=true&disable_animations=true" width="600" alt="Top languages">
+</div>
 
-![GitHub streak stats](https://streak-stats.demolab.com?user=eyadaldaoud&theme=default&hide_border=true&disable_animations=true)
-
-## GitHub stats
-
-![Eyad's GitHub stats](https://github-readme-stats.vercel.app/api?username=eyadaldaoud&show_icons=true&theme=default&hide_border=true&disable_animations=true&custom_title=Eyad%27s%20GitHub%20Stats)
-
-## Top languages
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=eyadaldaoud&layout=compact&theme=default&hide_border=true&disable_animations=true)
-
-## Contact
-
-[Portfolio](https://eyad.vercel.app) · [GitHub repositories](https://github.com/eyadaldaoud?tab=repositories)
+<h2 align="center">Contact</h2>
+<p align="center"><a href="https://eyad.vercel.app">Portfolio</a> · <a href="https://github.com/eyadaldaoud?tab=repositories">GitHub repositories</a></p>

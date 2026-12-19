@@ -25,7 +25,7 @@ The product is the landing page of Eyad's GitHub profile, rendered from this rep
 ## Capabilities and Constraints
 
 - Display only “Eyad”; never display “Eyad Aldaoud” or “EYAD_ALDAOUD” in profile text. GitHub usernames and URLs remain unchanged.
-- Use standard GitHub Markdown and reliable third-party widgets for the contribution graph, streak stats, GitHub stats, and top languages.
+- Use standard GitHub Markdown and reliable third-party widgets for the contribution graph, streak stats, GitHub stats, and top languages. Use dark widget themes, centered headings and widgets, and a uniform widget width.
 - Include portfolio and GitHub repository contact links. Do not include custom SVG panels, hosted font files, toolkit sections, or custom project spreads.
 - Do not fabricate metrics, testimonials, employers, or other claims. Widget titles must not introduce the full name.
 
