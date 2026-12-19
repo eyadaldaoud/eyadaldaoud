@@ -14,7 +14,7 @@
 
 <h2 align="center">Top languages</h2>
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eyadaldaoud&layout=compact&theme=dark&hide_border=true&disable_animations=true" width="600" alt="Top languages">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eyadaldaoud&layout=compact&theme=dark&hide_border=true&disable_animations=true&exclude_repo=Django-Project" width="600" alt="Top languages">
 </div>
 
 <h2 align="center">Contact</h2>
