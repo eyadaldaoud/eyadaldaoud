@@ -1,102 +1,24 @@
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/eyadaldaoud/eyadaldaoud/main/assets/profile-banner-engineer.svg" alt="Eyad Aldaoud · Software Engineer" width="100%" />
-
-<br />
-
-<a href="#selected-work">WORK</a> &nbsp;·&nbsp; <a href="#toolkit">TOOLKIT</a> &nbsp;·&nbsp; <a href="#contact">CONTACT</a>
-
-</div>
-
-<br />
-
-## Selected work
-
-<table>
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td colspan="6" width="100%" valign="top"><a href="#user-content-selected-work"><img src="https://raw.githubusercontent.com/eyadaldaoud/eyadaldaoud/main/assets/profile-header.svg" width="100%" align="top" alt="Eyad Aldaoud — software engineer, end-to-end product engineering. Selected work: four projects."></a></td></tr>
 <tr>
-<td width="50%" valign="top">
-
-### [QuantaLab ↗](https://thequantalab.vercel.app/)
-
-An interactive 3D double-slit experiment. Explore wave and particle modes, change the wavelength, and watch the probability distribution respond.
-
-**Next.js** · **TypeScript** · **Three.js**
-
-[Source](https://github.com/eyadaldaoud/QuantaLab)
-
-</td>
-<td width="50%" valign="top">
-
-### [CrossPost Bot ↗](https://github.com/eyadaldaoud/cross-post-bot)
-
-A Telegram workflow for publishing video to Instagram Reels and Facebook Pages, with retry-safe processing.
-
-**Next.js** · **Supabase** · **Telegram** · **Meta API**
-
-</td>
+<td colspan="2" width="33.333%" valign="top"><a href="#user-content-selected-work"><img src="https://raw.githubusercontent.com/eyadaldaoud/eyadaldaoud/main/assets/nav-work.svg" width="100%" align="top" alt="Work"></a></td>
+<td colspan="2" width="33.333%" valign="top"><a href="#user-content-toolkit"><img src="https://raw.githubusercontent.com/eyadaldaoud/eyadaldaoud/main/assets/nav-toolkit.svg" width="100%" align="top" alt="Toolkit"></a></td>
+<td colspan="2" width="33.333%" valign="top"><a href="#user-content-contact"><img src="https://raw.githubusercontent.com/eyadaldaoud/eyadaldaoud/main/assets/nav-contact.svg" width="100%" align="top" alt="Contact"></a></td>
 </tr>
+<tr><td colspan="6" width="100%" valign="top"><a id="selected-work"></a><a href="https://thequantalab.vercel.app/"><img src="https://raw.githubusercontent.com/eyadaldaoud/eyadaldaoud/main/assets/project-01-lane.svg" width="100%" align="top" alt="01 QuantaLab. An interactive 3D double-slit experiment. Explore wave and particle modes, change the wavelength, and watch the probability distribution respond. Next.js, TypeScript, Three.js. Open live."></a></td></tr>
 <tr>
-<td width="50%" valign="top">
-
-### [MailCleaner ↗](https://github.com/eyadaldaoud/mail-cleaner)
-
-A Gmail cleanup dashboard with bulk actions and saved rules. It processes message metadata without storing email content.
-
-**Next.js** · **Google OAuth** · **Supabase**
-
-</td>
-<td width="50%" valign="top">
-
-### [Fawtara ↗](https://eyadg.netlify.app)
-
-A bilingual invoice builder with RTL layouts, four templates, live preview, and PDF export.
-
-**Next.js** · **TypeScript** · **Supabase**
-
-</td>
+<td colspan="3" width="50%" valign="top"><a href="https://thequantalab.vercel.app/"><img src="https://raw.githubusercontent.com/eyadaldaoud/eyadaldaoud/main/assets/button-live.svg" width="100%" align="top" alt="Open QuantaLab live"></a></td>
+<td colspan="3" width="50%" valign="top"><a href="https://github.com/eyadaldaoud/QuantaLab"><img src="https://raw.githubusercontent.com/eyadaldaoud/eyadaldaoud/main/assets/button-source.svg" width="100%" align="top" alt="Open QuantaLab source"></a></td>
 </tr>
+<tr><td colspan="6" width="100%" valign="top"><a href="https://github.com/eyadaldaoud/cross-post-bot"><img src="https://raw.githubusercontent.com/eyadaldaoud/eyadaldaoud/main/assets/project-02-lane.svg" width="100%" align="top" alt="02 CrossPost Bot. A Telegram workflow for publishing video to Instagram Reels and Facebook Pages, with retry-safe processing. Next.js, Supabase, Telegram, Meta API. Open source."></a></td></tr>
+<tr><td colspan="6" width="100%" valign="top"><a href="https://github.com/eyadaldaoud/mail-cleaner"><img src="https://raw.githubusercontent.com/eyadaldaoud/eyadaldaoud/main/assets/project-03-lane.svg" width="100%" align="top" alt="03 MailCleaner. A Gmail cleanup dashboard with bulk actions and saved rules. It processes message metadata without storing email content. Next.js, Google OAuth, Supabase. Open source."></a></td></tr>
+<tr><td colspan="6" width="100%" valign="top"><a href="https://eyadg.netlify.app"><img src="https://raw.githubusercontent.com/eyadaldaoud/eyadaldaoud/main/assets/project-04-lane.svg" width="100%" align="top" alt="04 Fawtara. A bilingual invoice builder with RTL layouts, four templates, live preview, and PDF export. Next.js, TypeScript, Supabase. Open live."></a></td></tr>
+<tr><td colspan="6" width="100%" valign="top"><a id="toolkit"></a><a href="https://github.com/eyadaldaoud?tab=repositories"><img src="https://raw.githubusercontent.com/eyadaldaoud/eyadaldaoud/main/assets/toolkit.svg" width="100%" align="top" alt="Toolkit. Interfaces: React, Next.js, TypeScript, JavaScript, Tailwind CSS, Three.js. Backend and data: Supabase, Python. Responsive interfaces, real integrations, RTL done right. Browse repositories."></a></td></tr>
+<tr><td colspan="6" width="100%" valign="top"><a href="https://github.com/eyadaldaoud"><img src="https://raw.githubusercontent.com/eyadaldaoud/eyadaldaoud/main/assets/activity-header.svg" width="100%" align="top" alt="GitHub activity log. Contribution streak."></a></td></tr>
+<tr><td colspan="6" width="100%" valign="top"><a href="https://github.com/eyadaldaoud"><img src="https://raw.githubusercontent.com/eyadaldaoud/eyadaldaoud/main/assets/github-activity.svg" width="100%" align="top" alt="Eyad's GitHub contribution streak: 725 total contributions, current streak 1, longest streak 12. Snapshot from December 19, 2026."></a></td></tr>
+<tr>
+<td colspan="3" width="50%" valign="top"><a id="contact"></a><a href="https://eyad.vercel.app"><img src="https://raw.githubusercontent.com/eyadaldaoud/eyadaldaoud/main/assets/button-portfolio.svg" width="100%" align="top" alt="Portfolio: eyad.vercel.app"></a></td>
+<td colspan="3" width="50%" valign="top"><a href="https://github.com/eyadaldaoud?tab=repositories"><img src="https://raw.githubusercontent.com/eyadaldaoud/eyadaldaoud/main/assets/button-repositories.svg" width="100%" align="top" alt="Projects: browse repositories"></a></td>
+</tr>
+<tr><td colspan="6" width="100%" valign="top"><a href="https://eyad.vercel.app"><img src="https://raw.githubusercontent.com/eyadaldaoud/eyadaldaoud/main/assets/contact.svg" width="100%" align="top" alt="Contact. Building useful things, one thoughtful detail at a time. Portfolio and repositories."></a></td></tr>
 </table>
-
-<br />
-
-## Toolkit
-
-<div align="center">
-
-**INTERFACES**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,threejs&perline=6" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, Three.js" />
-
-<br /><br />
-
-**BACKEND & DATA**
-
-<img src="https://skillicons.dev/icons?i=supabase,python&perline=6" alt="Supabase, Python" />
-
-</div>
-
-<br />
-
-## GitHub activity
-
-<div align="center">
-
-<img height="165" src="https://streak-stats.demolab.com?user=eyadaldaoud&theme=tokyonight&hide_border=true&card_width=450" alt="Eyad's GitHub contribution streak" />
-
-</div>
-
-<br />
-
-## Contact
-
-<div align="center" id="contact">
-
-<a href="https://eyad.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-eyad.vercel.app-0C1A30?style=for-the-badge&logo=netlify&logoColor=00C7B7" alt="Portfolio" /></a>
-<a href="https://github.com/eyadaldaoud?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-browse%20repositories-0C1A30?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
-
-</div>
-
-<div align="center">
-<br />
-<sub>Building useful things, one thoughtful detail at a time.</sub>
-</div>

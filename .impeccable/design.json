@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-19T19:26:41.387Z",
+  "title": "Design System: Eyad Aldaoud GitHub Profile — Source Stage",
+  "extensions": {
+    "colorMeta": {
+      "projector-black": {
+        "role": "neutral",
+        "displayName": "Projector Black",
+        "canonical": "#080B0A",
+        "tonalRamp": ["#090C0B", "#222625", "#3F4342", "#5E6261", "#7F8382", "#A2A6A5", "#C6CAC9", "#EDEFEE"]
+      },
+      "buffer": {
+        "role": "neutral",
+        "displayName": "Buffer",
+        "canonical": "#0D0D0D",
+        "tonalRamp": ["#0B0B0B", "#252525", "#424242", "#616161", "#828282", "#A5A5A5", "#C9C9C9", "#EEEEEE"]
+      },
+      "phosphor-green": {
+        "role": "primary",
+        "displayName": "Phosphor Green",
+        "canonical": "#39FF88",
+        "tonalRamp": ["#001A00", "#003B00", "#005C00", "#008000", "#00A42F", "#00C955", "#14F079", "#C1FFCF"]
+      },
+      "syntax-magenta": {
+        "role": "secondary",
+        "displayName": "Syntax Magenta",
+        "canonical": "#FF4FD8",
+        "tonalRamp": ["#27001D", "#5D0049", "#88006D", "#AF0090", "#D81FB4", "#FF54D9", "#FFA3EA", "#FFE4F9"]
+      },
+      "flash-amber": {
+        "role": "tertiary",
+        "displayName": "Flash Amber",
+        "canonical": "#FFB000",
+        "tonalRamp": ["#260000", "#4F0200", "#712A00", "#954D00", "#BA6F00", "#E09300", "#FFBB48", "#FFEBCD"]
+      },
+      "off-white": {
+        "role": "neutral",
+        "displayName": "Off-White",
+        "canonical": "#E8F0E9",
+        "tonalRamp": ["#080D08", "#212722", "#3E443E", "#5C635D", "#7D857E", "#A0A7A1", "#C4CCC5", "#E9F1EA"]
+      },
+      "muted-green-gray": {
+        "role": "neutral",
+        "displayName": "Muted Green-Gray",
+        "canonical": "#A8B8AE",
+        "tonalRamp": ["#060D09", "#1C2921", "#38463D", "#57655C", "#78877D", "#9AAAA0", "#C1CCC5", "#ECEFED"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "The selected_work.ts buffer title with its amber cursor block." },
+      "headline": { "displayName": "Headline", "purpose": "Project names and section titles (EYAD_ALDAOUD, TOOLKIT, GITHUB_ACTIVITY.LOG, CONTACT)." },
+      "title": { "displayName": "Title", "purpose": "Button labels (LIVE, SOURCE, PORTFOLIO, PROJECTS); navigation labels sit at 22px." },
+      "body": { "displayName": "Body", "purpose": "Project descriptions and the contact tagline at tight terminal leading." },
+      "label": { "displayName": "Label", "purpose": "Technology stacks, kickers, destination labels, navigation buttons, and provenance lines." }
+    },
+    "shadows": [],
+    "motion": [],
+    "breakpoints": [
+      { "name": "panel", "value": "640px" },
+      { "name": "phone", "value": "390px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Action Button — Live",
+      "kind": "button",
+      "refersTo": "button-action-live",
+      "description": "Phosphor-green stage button opening a project's live destination (LIVE, 400x80 panel).",
+      "html": "<a class=\"ds-btn ds-btn-live\" href=\"https://thequantalab.vercel.app/\">LIVE</a>",
+      "css": ".ds-btn{display:flex;align-items:center;justify-content:center;width:400px;height:80px;box-sizing:border-box;background-color:#080B0A;background-image:repeating-linear-gradient(0deg,transparent 0 3px,rgba(57,255,136,0.045) 3px 4px);border:1px solid;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:26px;font-weight:700;text-decoration:none} .ds-btn-live{color:#39FF88;border-color:rgba(57,255,136,0.65)} .ds-btn:hover{border-color:currentColor} .ds-btn:focus-visible{outline:2px solid #FFB000;outline-offset:2px}"
+    },
+    {
+      "name": "Action Button — Source",
+      "kind": "button",
+      "refersTo": "button-action-source",
+      "description": "Syntax-magenta stage button opening a project's source repository (SOURCE, 400x80 panel).",
+      "html": "<a class=\"ds-btn ds-btn-source\" href=\"https://github.com/eyadaldaoud/QuantaLab\">SOURCE</a>",
+      "css": ".ds-btn{display:flex;align-items:center;justify-content:center;width:400px;height:80px;box-sizing:border-box;background-color:#080B0A;background-image:repeating-linear-gradient(0deg,transparent 0 3px,rgba(57,255,136,0.045) 3px 4px);border:1px solid;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:26px;font-weight:700;text-decoration:none} .ds-btn-source{color:#FF4FD8;border-color:rgba(255,79,216,0.65)} .ds-btn:hover{border-color:currentColor} .ds-btn:focus-visible{outline:2px solid #FFB000;outline-offset:2px}"
+    },
+    {
+      "name": "Extended Button — Portfolio",
+      "kind": "button",
+      "refersTo": "button-action-portfolio",
+      "description": "Flash-amber extended stage button with a sublabel, opening the portfolio destination.",
+      "html": "<a class=\"ds-btn ds-btn-portfolio\" href=\"https://eyad.vercel.app\"><span class=\"ds-btn-label\">PORTFOLIO</span><span class=\"ds-btn-sub\">EYAD.VERCEL.APP</span></a>",
+      "css": ".ds-btn{display:flex;align-items:center;justify-content:center;width:400px;height:80px;box-sizing:border-box;background-color:#080B0A;background-image:repeating-linear-gradient(0deg,transparent 0 3px,rgba(57,255,136,0.045) 3px 4px);border:1px solid;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-decoration:none} .ds-btn-portfolio{flex-direction:column;gap:6px;color:#FFB000;border-color:rgba(255,176,0,0.65)} .ds-btn-label{font-size:28px;font-weight:700} .ds-btn-sub{font-size:20px;font-weight:700} .ds-btn:hover{border-color:currentColor} .ds-btn:focus-visible{outline:2px solid #FFB000;outline-offset:2px}"
+    },
+    {
+      "name": "Extended Button — Projects",
+      "kind": "button",
+      "refersTo": "button-action-repositories",
+      "description": "Phosphor-green extended stage button with a sublabel, opening the repository list.",
+      "html": "<a class=\"ds-btn ds-btn-projects\" href=\"https://github.com/eyadaldaoud?tab=repositories\"><span class=\"ds-btn-label\">PROJECTS</span><span class=\"ds-btn-sub\">BROWSE REPOSITORIES</span></a>",
+      "css": ".ds-btn{display:flex;align-items:center;justify-content:center;width:400px;height:80px;box-sizing:border-box;background-color:#080B0A;background-image:repeating-linear-gradient(0deg,transparent 0 3px,rgba(57,255,136,0.045) 3px 4px);border:1px solid;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-decoration:none} .ds-btn-projects{flex-direction:column;gap:6px;color:#39FF88;border-color:rgba(57,255,136,0.65)} .ds-btn-label{font-size:28px;font-weight:700} .ds-btn-sub{font-size:20px;font-weight:700} .ds-btn:hover{border-color:currentColor} .ds-btn:focus-visible{outline:2px solid #FFB000;outline-offset:2px}"
+    },
+    {
+      "name": "Stage Navigation",
+      "kind": "nav",
+      "refersTo": "button-nav",
+      "description": "Three-up navigation row: WORK (phosphor), TOOLKIT (magenta), CONTACT (amber), each a 200x60 linked panel.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-btn ds-nav-work\" href=\"#user-content-selected-work\">WORK</a><a class=\"ds-nav-btn ds-nav-toolkit\" href=\"#user-content-toolkit\">TOOLKIT</a><a class=\"ds-nav-btn ds-nav-contact\" href=\"#user-content-contact\">CONTACT</a></nav>",
+      "css": ".ds-nav{display:flex;gap:8px;width:640px} .ds-nav-btn{flex:1;display:flex;align-items:center;justify-content:center;height:60px;box-sizing:border-box;background-color:#080B0A;background-image:repeating-linear-gradient(0deg,transparent 0 3px,rgba(57,255,136,0.045) 3px 4px);border:1px solid;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:22px;font-weight:700;text-decoration:none} .ds-nav-work{color:#39FF88;border-color:rgba(57,255,136,0.65)} .ds-nav-toolkit{color:#FF4FD8;border-color:rgba(255,79,216,0.65)} .ds-nav-contact{color:#FFB000;border-color:rgba(255,176,0,0.65)} .ds-nav-btn:hover{border-color:currentColor} .ds-nav-btn:focus-visible{outline:2px solid #FFB000;outline-offset:2px}"
+    },
+    {
+      "name": "Project Lane (active)",
+      "kind": "custom",
+      "refersTo": "panel",
+      "description": "Signature 640x160 project lane: numbered name, destination label, description, tech line, and sixteen-step pattern bars; active lane carries the amber border.",
+      "html": "<a class=\"ds-lane ds-lane-active\" href=\"https://thequantalab.vercel.app/\"><span class=\"ds-lane-num\">01</span><span class=\"ds-lane-name\">QuantaLab</span><span class=\"ds-lane-dest\">OPEN LIVE</span><span class=\"ds-lane-desc\">An interactive 3D double-slit experiment. Explore wave and particle modes, change the wavelength, and watch the probability distribution respond.</span><span class=\"ds-lane-tech\">Next.js · TypeScript · Three.js</span><svg class=\"ds-lane-bars\" width=\"112\" height=\"16\" viewBox=\"0 0 112 16\" aria-hidden=\"true\"><rect x=\"0\" y=\"9\" width=\"4\" height=\"7\" fill=\"#FFB000\" opacity=\".9\"/><rect x=\"7\" y=\"4\" width=\"4\" height=\"12\" fill=\"#39FF88\" opacity=\".9\"/><rect x=\"14\" y=\"7\" width=\"4\" height=\"9\" fill=\"#39FF88\" opacity=\".9\"/><rect x=\"21\" y=\"1\" width=\"4\" height=\"15\" fill=\"#FF4FD8\" opacity=\".9\"/><rect x=\"28\" y=\"10\" width=\"4\" height=\"6\" fill=\"#39FF88\" opacity=\".9\"/><rect x=\"35\" y=\"5\" width=\"4\" height=\"11\" fill=\"#39FF88\" opacity=\".9\"/><rect x=\"42\" y=\"2\" width=\"4\" height=\"14\" fill=\"#39FF88\" opacity=\".9\"/><rect x=\"49\" y=\"8\" width=\"4\" height=\"8\" fill=\"#FF4FD8\" opacity=\".9\"/><rect x=\"56\" y=\"3\" width=\"4\" height=\"13\" fill=\"#39FF88\" opacity=\".9\"/><rect x=\"63\" y=\"9\" width=\"4\" height=\"7\" fill=\"#39FF88\" opacity=\".9\"/><rect x=\"70\" y=\"4\" width=\"4\" height=\"12\" fill=\"#39FF88\" opacity=\".9\"/><rect x=\"77\" y=\"1\" width=\"4\" height=\"15\" fill=\"#FF4FD8\" opacity=\".9\"/><rect x=\"84\" y=\"7\" width=\"4\" height=\"9\" fill=\"#39FF88\" opacity=\".9\"/><rect x=\"91\" y=\"10\" width=\"4\" height=\"6\" fill=\"#FF4FD8\" opacity=\".9\"/><rect x=\"98\" y=\"5\" width=\"4\" height=\"11\" fill=\"#39FF88\" opacity=\".9\"/><rect x=\"105\" y=\"2\" width=\"4\" height=\"14\" fill=\"#FF4FD8\" opacity=\".9\"/></svg></a>",
+      "css": ".ds-lane{position:relative;display:block;width:640px;height:160px;box-sizing:border-box;padding:16px;background-color:#080B0A;background-image:repeating-linear-gradient(0deg,transparent 0 3px,rgba(57,255,136,0.045) 3px 4px);border:1px solid rgba(57,255,136,0.22);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-decoration:none} .ds-lane-active{border-color:rgba(255,176,0,0.65)} .ds-lane:hover{border-color:currentColor} .ds-lane:focus-visible{outline:2px solid #FFB000;outline-offset:2px} .ds-lane-num{position:absolute;left:16px;top:14px;font-size:18px;font-weight:700;color:#FF4FD8} .ds-lane-active .ds-lane-num{color:#FFB000} .ds-lane-name{position:absolute;left:52px;top:10px;font-size:32px;font-weight:700;color:#39FF88} .ds-lane-dest{position:absolute;right:16px;top:12px;font-size:16px;font-weight:700;color:#FFB000} .ds-lane-desc{position:absolute;left:52px;top:48px;width:420px;font-size:22px;line-height:22px;color:#E8F0E9} .ds-lane-tech{position:absolute;left:52px;bottom:10px;font-size:18px;color:#FF4FD8} .ds-lane-bars{position:absolute;right:16px;bottom:12px}"
+    },
+    {
+      "name": "Activity Panel",
+      "kind": "custom",
+      "refersTo": "panel",
+      "description": "Dated GitHub activity snapshot: three stat cells (total / current / longest streak) with dividers, amber cursor, and provenance line.",
+      "html": "<div class=\"ds-activity\"><div class=\"ds-activity-grid\"><div class=\"ds-stat\"><span class=\"ds-stat-num ds-stat-green\">725</span><span class=\"ds-stat-label\">TOTAL CONTRIBUTIONS</span><span class=\"ds-stat-date\">APR 8, 2022 - PRESENT</span></div><div class=\"ds-stat\"><span class=\"ds-stat-num ds-stat-amber\">1<i class=\"ds-cursor-sm\"></i></span><span class=\"ds-stat-label\">CURRENT STREAK</span><span class=\"ds-stat-date ds-stat-green\">DEC 19</span></div><div class=\"ds-stat\"><span class=\"ds-stat-num ds-stat-green\">12</span><span class=\"ds-stat-label\">LONGEST STREAK</span><span class=\"ds-stat-date\">MAR 20, 2025 - MAR 31, 2025</span></div></div><div class=\"ds-activity-source\">SOURCE: STREAK-STATS / 2026-12-19</div></div>",
+      "css": ".ds-activity{width:640px;box-sizing:border-box;padding:20px;background-color:#080B0A;background-image:repeating-linear-gradient(0deg,transparent 0 3px,rgba(57,255,136,0.045) 3px 4px);border:1px solid rgba(57,255,136,0.22);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace} .ds-activity-grid{display:grid;grid-template-columns:1fr 1fr 1fr} .ds-stat{display:flex;flex-direction:column;align-items:center;gap:6px;padding:8px 12px;text-align:center} .ds-stat+.ds-stat{border-left:1px solid rgba(57,255,136,0.25)} .ds-stat-num{font-size:44px;font-weight:700;line-height:1} .ds-stat-green{color:#39FF88} .ds-stat-amber{color:#FFB000} .ds-stat-label{font-size:16px;font-weight:700;color:#FF4FD8} .ds-stat-date{font-size:14px;color:#FFB000} .ds-stat-date.ds-stat-green{color:#39FF88} .ds-cursor-sm{display:inline-block;width:8px;height:32px;background:#FFB000;margin-left:6px;vertical-align:middle} .ds-activity-source{margin-top:12px;font-size:12px;color:#A8B8AE;text-align:center}"
+    },
+    {
+      "name": "Code Buffer Header",
+      "kind": "custom",
+      "refersTo": "panel",
+      "description": "640x200 header panel: EYAD_ALDAOUD identity, role line, and the selected_work.ts display title with its static amber cursor.",
+      "html": "<div class=\"ds-buffer\"><div class=\"ds-buffer-top\"><span class=\"ds-buffer-name\">EYAD_ALDAOUD</span><span class=\"ds-buffer-audience\">CLIENTS + COLLABORATORS</span></div><div class=\"ds-buffer-role\">SOFTWARE ENGINEER / END-TO-END PRODUCT ENGINEERING</div><div class=\"ds-buffer-title\">selected_work.ts<i class=\"ds-cursor-lg\"></i><span class=\"ds-buffer-count\">04 PROJECTS</span></div><div class=\"ds-buffer-sub\">Interfaces, integrations, and thoughtful details<br>built end to end.</div></div>",
+      "css": ".ds-buffer{position:relative;width:640px;height:200px;box-sizing:border-box;padding:20px;background-color:#080B0A;background-image:repeating-linear-gradient(0deg,transparent 0 3px,rgba(57,255,136,0.045) 3px 4px);border:1px solid rgba(57,255,136,0.22);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace} .ds-buffer-top{display:flex;justify-content:space-between;align-items:baseline} .ds-buffer-name{font-size:32px;font-weight:700;color:#39FF88} .ds-buffer-audience{font-size:16px;font-weight:700;color:#FF4FD8} .ds-buffer-role{margin-top:4px;font-size:16px;color:#A8B8AE} .ds-buffer-title{margin-top:24px;font-size:42px;font-weight:700;color:#E8F0E9} .ds-cursor-lg{display:inline-block;width:11px;height:36px;background:#FFB000;margin-left:8px;vertical-align:middle} .ds-buffer-count{float:right;font-size:18px;font-weight:700;color:#FFB000} .ds-buffer-sub{margin-top:8px;font-size:20px;line-height:24px;color:#A8B8AE}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Source Stage",
+    "overview": "The profile is a live code buffer, not a portfolio page. Every panel is a square, projector-black terminal surface carrying phosphor syntax: project names in phosphor green, technology stacks in syntax magenta, body copy in off-white, and a single static amber cursor that introduces the four project lanes — the projects themselves, not a hero above generic cards.\n\nDepth is flat. There are no shadows, glows, or gradients anywhere in the system; depth comes from an 8×4 scanline texture, 1px borders, and sparse glitch nicks. Components are immediate, precise stage controls: each linked SVG panel is a button, a lane, or a readout, and its accent color tells you what kind of destination it opens.\n\nThe old dark gradient banner is explicitly rejected. The previous assets/profile-banner-engineer.svg (blue/violet gradients) is preserved in the repo for reference but unused; nothing in the current README references it.",
+    "keyCharacteristics": [
+      "Projector-black live code buffer with phosphor syntax, scanline depth, and an amber cursor",
+      "Flat elevation: scanline and 1px border depth only, no shadows or gradients",
+      "Square panels and precise stage controls; every panel is a linked, static SVG",
+      "Monospace-only typography on a 640-unit viewBox, scaled to 100% width"
+    ],
+    "rules": [
+      {
+        "name": "The Amber Cursor Rule",
+        "body": "Flash amber marks exactly one live thing at a time: the cursor, the active lane, or the primary destination. Its scarcity is what makes it read as \"live.\"",
+        "section": "colors"
+      },
+      {
+        "name": "The One Keyboard Rule",
+        "body": "Every glyph on the profile is monospace. No proportional or decorative second family — not even for emphasis.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat-By-Default Rule",
+        "body": "No shadows, glows, gradients, or blur anywhere. If depth is needed, it is scanlines, borders, or glitch marks — never elevation.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do ship every panel as a static, linked SVG with descriptive alt text; GitHub Markdown strips custom CSS, font colors, and table backgrounds, so the SVGs carry the whole visual world.",
+      "Do use explicit <a id=\"...\"> targets with GitHub-prefixed hrefs (#user-content-selected-work) for in-page navigation.",
+      "Do keep the amber cursor static (no blink); blinking is not reliably expressible in GitHub-rendered images.",
+      "Do refresh the activity snapshot periodically: github-activity.svg re-renders real streak-stats values fetched 2026-12-19, and both the numbers and the SNAPSHOT 2026-12-19 date must be updated together.",
+      "Do keep assets/profile-banner-engineer.svg in the repo as the preserved previous banner; it is intentionally unused by the current README."
+    ],
+    "donts": [
+      "Don't reintroduce the old dark gradient banner or any gradient, glow, or shadow decoration; the flat scanline world explicitly replaced it.",
+      "Don't rely on custom CSS, HTML font colors, or table backgrounds in README.md — GitHub strips them.",
+      "Don't shrink phone text below the stage scale to fit more content; the 22px-on-640-viewBox body copy (~12px at 390px) is the accepted phone-type decision.",
+      "Don't fabricate metrics, testimonials, or claims; activity numbers must come from a real, dated fetch."
+    ]
+  }
+}

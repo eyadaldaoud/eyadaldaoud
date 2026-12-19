@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="80" viewBox="0 0 400 80">
+<defs>
+  <pattern id="scan" width="8" height="4" patternUnits="userSpaceOnUse">
+    <rect width="8" height="4" fill="#080B0A"/>
+    <path d="M0 3.5H8" stroke="#39FF88" stroke-opacity=".045" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="400" height="80" fill="url(#scan)"/>
+<rect x="1" y="1" width="398" height="78" fill="none" stroke="#39FF88" stroke-opacity=".65" stroke-width="1"/>
+<text x="200" y="34" fill="#39FF88" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="28" font-weight="700" text-anchor="middle">PROJECTS</text><text x="200" y="62" fill="#39FF88" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" text-anchor="middle">BROWSE REPOSITORIES</text><rect x="346" y="10" width="22" height="3" fill="#FF4FD8" opacity=".22"/><rect x="370" y="18" width="12" height="3" fill="#39FF88" opacity=".22"/><rect x="18" y="68" width="28" height="2" fill="#FF4FD8" opacity=".22"/><rect x="54" y="68" width="10" height="2" fill="#39FF88" opacity=".22"/>
+</svg>
