@@ -8,7 +8,7 @@ web
 
 ## Users
 
-Primary visitors are potential clients and collaborators who land on Eyad Aldaoud's GitHub profile to evaluate his work and decide whether to explore a project or get in touch.
+Primary visitors are potential clients and collaborators who land on Eyad's GitHub profile to evaluate his work and decide whether to explore a project or get in touch.
 
 ## Product Purpose
 
@@ -25,16 +25,16 @@ The product is the landing page of Eyad's GitHub profile, rendered from this rep
 ## Capabilities and Constraints
 
 - The profile is a static GitHub README with hosted SVG and third-party image assets; it must remain compatible with GitHub's Markdown rendering.
-- Current factual content includes four featured projects, their links and technologies, a toolkit, GitHub activity, portfolio, and repository links. All current content and links must remain; the redesign changes presentation only.
+- Current profile scope is four featured projects and contact destinations only. Toolkit and GitHub activity are intentionally removed in this redesign; all project descriptions, technologies, and project/contact links must remain.
 - The existing project names, descriptions, destinations, and personal name are the source of truth; no metrics, testimonials, employers, or other claims should be fabricated.
 
 ## Brand Commitments
 
-Use the name Eyad Aldaoud and preserve the existing professional, useful, detail-oriented voice. The current work centers on web products, thoughtful interfaces, integrations, and RTL experiences. The profile must not look like a generic developer portfolio.
+Use the name Eyad only; never display Eyad Aldaoud or EYAD_ALDAOUD in the profile. GitHub usernames and URLs remain unchanged. Preserve the existing professional, useful, detail-oriented voice. The current work centers on web products, thoughtful interfaces, integrations, and RTL experiences. The profile must not look like a generic developer portfolio, a dark terminal, a dense phone layout, or a collection of excessive panels and effects.
 
 ## Evidence on Hand
 
-- `README.md`: current profile copy, four featured projects, technologies, activity widget, and contact links.
+- `README.md`: incumbent profile copy, four featured projects, technologies, toolkit, activity widget, and contact links. The new scope keeps only projects and contact.
 - `assets/profile-banner-engineer.svg`: current hosted profile banner and its source asset.
 - No customer testimonials, performance benchmarks, usage metrics, or additional proof assets are present; none should be invented.
 
