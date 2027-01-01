@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Eyad</h1>
-<p align="center">Software engineer building web products end to end.</p>
+<p align="center">Software engineer building stuff end to end.</p>
 
 <h2 align="center">GitHub activity</h2>
 <div align="center">
@@ -9,12 +9,12 @@
 
 <h2 align="center">GitHub stats</h2>
 <div align="center">
-<img src="https://github-readme-stats-one.vercel.app/api?username=eyadaldaoud&show_icons=true&theme=dark&hide_border=true&disable_animations=true&custom_title=Eyad%27s%20GitHub%20Stats" width="600" alt="Eyad's GitHub stats">
+<img src="https://github-readme-stats.shion.dev/api?username=eyadaldaoud&show_icons=true&theme=dark&hide_border=true&disable_animations=true&custom_title=Eyad%27s%20GitHub%20Stats" width="600" alt="Eyad's GitHub stats">
 </div>
 
 <h2 align="center">Top languages</h2>
 <div align="center">
-<img src="https://github-readme-stats-one.vercel.app/api/top-langs/?username=eyadaldaoud&layout=compact&theme=dark&hide_border=true&disable_animations=true&exclude_repo=Django-Project" width="600" alt="Top languages">
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=eyadaldaoud&layout=compact&theme=dark&hide_border=true&disable_animations=true&exclude_repo=Django-Project" width="600" alt="Top languages">
 </div>
 
 <h2 align="center">Contact</h2>
